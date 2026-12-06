@@ -1,0 +1,8 @@
+.venv/
+.venv-appguard/
+__pycache__/
+*.pyc
+appguard.db
+apps.json
+locks.json
+settings.json
